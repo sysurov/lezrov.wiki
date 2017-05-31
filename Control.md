@@ -145,7 +145,7 @@ void Timer2Initialize(void)
     TIM2->CCR1=3000;
     TIM2->CCR1=3000;
 }
-  定时器2的相关设置 初始化PWM产生
+    定时器2的相关设置 初始化PWM产生
 ***
 
 
