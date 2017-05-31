@@ -60,7 +60,7 @@ MPU6050其实就是一个 I2C 器件，里面有很多寄存器（但是我们�
 	    AccelOffset.Z=-1500;
     }
 
-（from"MPU.h"）
+（from"MPU.c"）
 
 **I2C 核心程序 （读/写）**
 
