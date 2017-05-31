@@ -157,7 +157,7 @@ MPU中数据存入结构中
 	    //读取MPU6050的角加速度数据
 	    Gyro.X	=((((int16_t)MPUData[8]) << 8) | MPUData[9]) - GyroOffset.X;
 	    Gyro.Y	=((((int16_t)MPUData[10]) << 8) | MPUData[11]) - GyroOffset.Y;
-            Gyro.Z	=((((int16_t)MPUData[12]) << 8) | MPUData[13]) - GyroOffset.Z;
+	    Gyro.Z	=((((int16_t)MPUData[12]) << 8) | MPUData[13]) - GyroOffset.Z;    
     }
 
 （from"MPU.c"）
